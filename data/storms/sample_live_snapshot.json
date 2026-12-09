@@ -1,0 +1,44 @@
+{
+  "fetched_at_utc": "2026-12-07T07:45:00Z",
+  "source_mode": "bundled_offline_snapshot",
+  "raw_bulletins": [
+    {
+      "source": "NOAA_SWPC",
+      "timestamp_utc": "2026-12-07T07:30:00Z",
+      "text": "ALERT: Geomagnetic K-index of 8 (G4 Severe) observed. Solar Radiation Storm S2 and Radio Blackout R3 reported."
+    },
+    {
+      "source": "NASA_DONKI",
+      "timestamp_utc": "2026-12-07T07:35:00Z",
+      "text": "DONKI CME/FLR: X2.4 flare with Earth-directed halo CME shock and Kp=8 response."
+    },
+    {
+      "source": "GFZ_HP30",
+      "timestamp_utc": "2026-12-07T07:30:00Z",
+      "text": "GFZ Potsdam Hp30 = 8.33 (G4 Severe)."
+    },
+    {
+      "source": "ICAO_PECASUS",
+      "timestamp_utc": "2026-12-07T07:40:00Z",
+      "text": "SWX ADVISORY: SWX EFFECT: HF COM SEV AND GNSS MOD. HNH."
+    }
+  ],
+  "satellite_asset": {
+    "asset_id": "SAT-LEO-EO-550",
+    "orbit_type": "LEO",
+    "altitude_km": 550,
+    "inclination_deg": 97.6,
+    "role": "Earth Observation"
+  },
+  "flight_asset": {
+    "flight_id": "AI101",
+    "route": "DEL-JFK",
+    "origin": "VIDP",
+    "destination": "KJFK",
+    "max_lat_deg": 77.0,
+    "cruise_fl": 380,
+    "primary_comm": "HF",
+    "backup_comm": "SATCOM_CPDLC",
+    "planned_approach": "WAAS_LPV"
+  }
+}

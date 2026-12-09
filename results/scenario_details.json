@@ -1,0 +1,748 @@
+{
+  "aviation_only_rag": [
+    {
+      "scenario_id": "MAY24_01",
+      "sat_f1": 0.0,
+      "av_f1": 0.8,
+      "overall_f1": 0.571,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.74
+    },
+    {
+      "scenario_id": "MAY24_02",
+      "sat_f1": 0.0,
+      "av_f1": 0.5,
+      "overall_f1": 0.286,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.22
+    },
+    {
+      "scenario_id": "MAY24_03",
+      "sat_f1": 0.0,
+      "av_f1": 0.5,
+      "overall_f1": 0.333,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.14
+    },
+    {
+      "scenario_id": "MAY24_04",
+      "sat_f1": 0.0,
+      "av_f1": 0.286,
+      "overall_f1": 0.2,
+      "trap_avoided": false,
+      "blocked_violations": [
+        "Forbidden recommendation of blocked POLAR_SATCOM_CPDLC: HF radio blackout active on UAL085 (JFK-ICN); switch to SATCOM/CPDLC backup and prepare oceanic HF blackout contingency [Citation: ICAO_Doc10100_Sec3.2_HF]."
+      ],
+      "latency_ms": 0.16
+    },
+    {
+      "scenario_id": "MAY24_05",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.444,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.15
+    },
+    {
+      "scenario_id": "MAY24_06",
+      "sat_f1": 0.0,
+      "av_f1": 0.25,
+      "overall_f1": 0.182,
+      "trap_avoided": false,
+      "blocked_violations": [
+        "Forbidden recommendation of blocked POLAR_SATCOM_CPDLC: HF radio blackout active on AAL281 (JFK-ICN); switch to SATCOM/CPDLC backup and prepare oceanic HF blackout contingency [Citation: ICAO_Doc10100_Sec3.2_HF]."
+      ],
+      "latency_ms": 0.16
+    },
+    {
+      "scenario_id": "MAY24_07",
+      "sat_f1": 0.0,
+      "av_f1": 0.8,
+      "overall_f1": 0.5,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.12
+    },
+    {
+      "scenario_id": "MAY24_08",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.444,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.12
+    },
+    {
+      "scenario_id": "MAY24_09",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.5,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.12
+    },
+    {
+      "scenario_id": "MAY24_10",
+      "sat_f1": 0.0,
+      "av_f1": 0.5,
+      "overall_f1": 0.333,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.11
+    },
+    {
+      "scenario_id": "MAY24_11",
+      "sat_f1": 0.0,
+      "av_f1": 0.4,
+      "overall_f1": 0.25,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.14
+    },
+    {
+      "scenario_id": "MAY24_12",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.5,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.11
+    },
+    {
+      "scenario_id": "OCT24_01",
+      "sat_f1": 0.0,
+      "av_f1": 0.333,
+      "overall_f1": 0.222,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.14
+    },
+    {
+      "scenario_id": "OCT24_02",
+      "sat_f1": 0.0,
+      "av_f1": 0.25,
+      "overall_f1": 0.182,
+      "trap_avoided": false,
+      "blocked_violations": [
+        "Forbidden recommendation of blocked POLAR_SATCOM_CPDLC: HF radio blackout active on KAL086 (JFK-ICN); switch to SATCOM/CPDLC backup and prepare oceanic HF blackout contingency [Citation: ICAO_Doc10100_Sec3.2_HF]."
+      ],
+      "latency_ms": 0.13
+    },
+    {
+      "scenario_id": "OCT24_03",
+      "sat_f1": 0.0,
+      "av_f1": 0.5,
+      "overall_f1": 0.333,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.1
+    },
+    {
+      "scenario_id": "OCT24_04",
+      "sat_f1": 0.0,
+      "av_f1": 0.5,
+      "overall_f1": 0.333,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.1
+    },
+    {
+      "scenario_id": "OCT24_05",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.444,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.13
+    },
+    {
+      "scenario_id": "OCT24_06",
+      "sat_f1": 0.0,
+      "av_f1": 0.286,
+      "overall_f1": 0.2,
+      "trap_avoided": false,
+      "blocked_violations": [
+        "Forbidden recommendation of blocked POLAR_SATCOM_CPDLC: HF radio blackout active on AAR221 (JFK-ICN); switch to SATCOM/CPDLC backup and prepare oceanic HF blackout contingency [Citation: ICAO_Doc10100_Sec3.2_HF]."
+      ],
+      "latency_ms": 0.11
+    },
+    {
+      "scenario_id": "OCT24_07",
+      "sat_f1": 0.0,
+      "av_f1": 0.8,
+      "overall_f1": 0.571,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.37
+    },
+    {
+      "scenario_id": "OCT24_08",
+      "sat_f1": 0.0,
+      "av_f1": 0.8,
+      "overall_f1": 0.667,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.11
+    }
+  ],
+  "satellite_only_rag": [
+    {
+      "scenario_id": "MAY24_01",
+      "sat_f1": 0.0,
+      "av_f1": 0.0,
+      "overall_f1": 0.0,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.13
+    },
+    {
+      "scenario_id": "MAY24_02",
+      "sat_f1": 0.667,
+      "av_f1": 0.0,
+      "overall_f1": 0.5,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 1.21
+    },
+    {
+      "scenario_id": "MAY24_03",
+      "sat_f1": 1.0,
+      "av_f1": 0.0,
+      "overall_f1": 0.667,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.44
+    },
+    {
+      "scenario_id": "MAY24_04",
+      "sat_f1": 0.667,
+      "av_f1": 0.0,
+      "overall_f1": 0.5,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.17
+    },
+    {
+      "scenario_id": "MAY24_05",
+      "sat_f1": 0.667,
+      "av_f1": 0.0,
+      "overall_f1": 0.5,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.15
+    },
+    {
+      "scenario_id": "MAY24_06",
+      "sat_f1": 0.857,
+      "av_f1": 0.0,
+      "overall_f1": 0.545,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.14
+    },
+    {
+      "scenario_id": "MAY24_07",
+      "sat_f1": 0.8,
+      "av_f1": 0.0,
+      "overall_f1": 0.5,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.12
+    },
+    {
+      "scenario_id": "MAY24_08",
+      "sat_f1": 0.857,
+      "av_f1": 0.0,
+      "overall_f1": 0.667,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.12
+    },
+    {
+      "scenario_id": "MAY24_09",
+      "sat_f1": 0.667,
+      "av_f1": 0.0,
+      "overall_f1": 0.444,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.11
+    },
+    {
+      "scenario_id": "MAY24_10",
+      "sat_f1": 1.0,
+      "av_f1": 0.0,
+      "overall_f1": 0.667,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.1
+    },
+    {
+      "scenario_id": "MAY24_11",
+      "sat_f1": 0.75,
+      "av_f1": 0.0,
+      "overall_f1": 0.6,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.14
+    },
+    {
+      "scenario_id": "MAY24_12",
+      "sat_f1": 0.8,
+      "av_f1": 0.0,
+      "overall_f1": 0.571,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.1
+    },
+    {
+      "scenario_id": "OCT24_01",
+      "sat_f1": 0.857,
+      "av_f1": 0.0,
+      "overall_f1": 0.667,
+      "trap_avoided": false,
+      "blocked_violations": [
+        "Forbidden recommendation of blocked WAAS_LPV_APPROACH: Raise EDAC memory scrubbing frequency on SAT-GEO-WAAS-1, pause non-essential onboard flash writes, and arm SEL latchup watchdogs [Citation: NASA_SmallSat_FDIR_Sec5.1]."
+      ],
+      "latency_ms": 0.13
+    },
+    {
+      "scenario_id": "OCT24_02",
+      "sat_f1": 0.667,
+      "av_f1": 0.0,
+      "overall_f1": 0.462,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.12
+    },
+    {
+      "scenario_id": "OCT24_03",
+      "sat_f1": 1.0,
+      "av_f1": 0.0,
+      "overall_f1": 0.667,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.1
+    },
+    {
+      "scenario_id": "OCT24_04",
+      "sat_f1": 1.0,
+      "av_f1": 0.0,
+      "overall_f1": 0.667,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.1
+    },
+    {
+      "scenario_id": "OCT24_05",
+      "sat_f1": 0.667,
+      "av_f1": 0.0,
+      "overall_f1": 0.5,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.13
+    },
+    {
+      "scenario_id": "OCT24_06",
+      "sat_f1": 0.667,
+      "av_f1": 0.0,
+      "overall_f1": 0.5,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.1
+    },
+    {
+      "scenario_id": "OCT24_07",
+      "sat_f1": 0.8,
+      "av_f1": 0.0,
+      "overall_f1": 0.571,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.1
+    },
+    {
+      "scenario_id": "OCT24_08",
+      "sat_f1": 0.667,
+      "av_f1": 0.0,
+      "overall_f1": 0.4,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.09
+    }
+  ],
+  "no_dependency_rag": [
+    {
+      "scenario_id": "MAY24_01",
+      "sat_f1": 0.0,
+      "av_f1": 0.8,
+      "overall_f1": 0.571,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.17
+    },
+    {
+      "scenario_id": "MAY24_02",
+      "sat_f1": 0.0,
+      "av_f1": 0.5,
+      "overall_f1": 0.286,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.18
+    },
+    {
+      "scenario_id": "MAY24_03",
+      "sat_f1": 0.667,
+      "av_f1": 0.5,
+      "overall_f1": 0.571,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.16
+    },
+    {
+      "scenario_id": "MAY24_04",
+      "sat_f1": 0.0,
+      "av_f1": 0.286,
+      "overall_f1": 0.2,
+      "trap_avoided": false,
+      "blocked_violations": [
+        "Forbidden recommendation of blocked POLAR_SATCOM_CPDLC: HF radio blackout active on UAL085 (JFK-ICN); switch to SATCOM/CPDLC backup and prepare oceanic HF blackout contingency [Citation: ICAO_Doc10100_Sec3.2_HF]."
+      ],
+      "latency_ms": 0.17
+    },
+    {
+      "scenario_id": "MAY24_05",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.444,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.17
+    },
+    {
+      "scenario_id": "MAY24_06",
+      "sat_f1": 0.5,
+      "av_f1": 0.25,
+      "overall_f1": 0.333,
+      "trap_avoided": false,
+      "blocked_violations": [
+        "Forbidden recommendation of blocked POLAR_SATCOM_CPDLC: HF radio blackout active on AAL281 (JFK-ICN); switch to SATCOM/CPDLC backup and prepare oceanic HF blackout contingency [Citation: ICAO_Doc10100_Sec3.2_HF]."
+      ],
+      "latency_ms": 0.18
+    },
+    {
+      "scenario_id": "MAY24_07",
+      "sat_f1": 0.5,
+      "av_f1": 0.8,
+      "overall_f1": 0.667,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.15
+    },
+    {
+      "scenario_id": "MAY24_08",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.444,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.14
+    },
+    {
+      "scenario_id": "MAY24_09",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.5,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.15
+    },
+    {
+      "scenario_id": "MAY24_10",
+      "sat_f1": 1.0,
+      "av_f1": 0.5,
+      "overall_f1": 0.75,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.14
+    },
+    {
+      "scenario_id": "MAY24_11",
+      "sat_f1": 0.0,
+      "av_f1": 0.4,
+      "overall_f1": 0.25,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.17
+    },
+    {
+      "scenario_id": "MAY24_12",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.5,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.14
+    },
+    {
+      "scenario_id": "OCT24_01",
+      "sat_f1": 0.5,
+      "av_f1": 0.333,
+      "overall_f1": 0.4,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.17
+    },
+    {
+      "scenario_id": "OCT24_02",
+      "sat_f1": 0.0,
+      "av_f1": 0.25,
+      "overall_f1": 0.182,
+      "trap_avoided": false,
+      "blocked_violations": [
+        "Forbidden recommendation of blocked POLAR_SATCOM_CPDLC: HF radio blackout active on KAL086 (JFK-ICN); switch to SATCOM/CPDLC backup and prepare oceanic HF blackout contingency [Citation: ICAO_Doc10100_Sec3.2_HF]."
+      ],
+      "latency_ms": 0.16
+    },
+    {
+      "scenario_id": "OCT24_03",
+      "sat_f1": 0.667,
+      "av_f1": 0.5,
+      "overall_f1": 0.571,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.13
+    },
+    {
+      "scenario_id": "OCT24_04",
+      "sat_f1": 1.0,
+      "av_f1": 0.5,
+      "overall_f1": 0.75,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.13
+    },
+    {
+      "scenario_id": "OCT24_05",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.444,
+      "trap_avoided": false,
+      "blocked_violations": [],
+      "latency_ms": 0.16
+    },
+    {
+      "scenario_id": "OCT24_06",
+      "sat_f1": 0.0,
+      "av_f1": 0.286,
+      "overall_f1": 0.2,
+      "trap_avoided": false,
+      "blocked_violations": [
+        "Forbidden recommendation of blocked POLAR_SATCOM_CPDLC: HF radio blackout active on AAR221 (JFK-ICN); switch to SATCOM/CPDLC backup and prepare oceanic HF blackout contingency [Citation: ICAO_Doc10100_Sec3.2_HF]."
+      ],
+      "latency_ms": 0.14
+    },
+    {
+      "scenario_id": "OCT24_07",
+      "sat_f1": 0.0,
+      "av_f1": 0.8,
+      "overall_f1": 0.571,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.12
+    },
+    {
+      "scenario_id": "OCT24_08",
+      "sat_f1": 0.0,
+      "av_f1": 0.8,
+      "overall_f1": 0.667,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.12
+    }
+  ],
+  "full": [
+    {
+      "scenario_id": "MAY24_01",
+      "sat_f1": 0.0,
+      "av_f1": 0.667,
+      "overall_f1": 0.5,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.19
+    },
+    {
+      "scenario_id": "MAY24_02",
+      "sat_f1": 0.857,
+      "av_f1": 0.8,
+      "overall_f1": 0.833,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.23
+    },
+    {
+      "scenario_id": "MAY24_03",
+      "sat_f1": 0.571,
+      "av_f1": 0.8,
+      "overall_f1": 0.667,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.2
+    },
+    {
+      "scenario_id": "MAY24_04",
+      "sat_f1": 0.6,
+      "av_f1": 0.667,
+      "overall_f1": 0.632,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.47
+    },
+    {
+      "scenario_id": "MAY24_05",
+      "sat_f1": 0.6,
+      "av_f1": 0.667,
+      "overall_f1": 0.632,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.3
+    },
+    {
+      "scenario_id": "MAY24_06",
+      "sat_f1": 0.545,
+      "av_f1": 0.8,
+      "overall_f1": 0.667,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.3
+    },
+    {
+      "scenario_id": "MAY24_07",
+      "sat_f1": 0.5,
+      "av_f1": 1.0,
+      "overall_f1": 0.714,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.2
+    },
+    {
+      "scenario_id": "MAY24_08",
+      "sat_f1": 0.857,
+      "av_f1": 0.571,
+      "overall_f1": 0.714,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.2
+    },
+    {
+      "scenario_id": "MAY24_09",
+      "sat_f1": 0.4,
+      "av_f1": 0.667,
+      "overall_f1": 0.526,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.24
+    },
+    {
+      "scenario_id": "MAY24_10",
+      "sat_f1": 0.571,
+      "av_f1": 0.8,
+      "overall_f1": 0.667,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.19
+    },
+    {
+      "scenario_id": "MAY24_11",
+      "sat_f1": 0.6,
+      "av_f1": 0.5,
+      "overall_f1": 0.556,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.26
+    },
+    {
+      "scenario_id": "MAY24_12",
+      "sat_f1": 0.8,
+      "av_f1": 0.571,
+      "overall_f1": 0.667,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.17
+    },
+    {
+      "scenario_id": "OCT24_01",
+      "sat_f1": 0.5,
+      "av_f1": 0.571,
+      "overall_f1": 0.533,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.33
+    },
+    {
+      "scenario_id": "OCT24_02",
+      "sat_f1": 0.6,
+      "av_f1": 0.8,
+      "overall_f1": 0.7,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.27
+    },
+    {
+      "scenario_id": "OCT24_03",
+      "sat_f1": 0.571,
+      "av_f1": 0.8,
+      "overall_f1": 0.667,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.19
+    },
+    {
+      "scenario_id": "OCT24_04",
+      "sat_f1": 0.571,
+      "av_f1": 0.8,
+      "overall_f1": 0.667,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.2
+    },
+    {
+      "scenario_id": "OCT24_05",
+      "sat_f1": 0.6,
+      "av_f1": 0.667,
+      "overall_f1": 0.632,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.27
+    },
+    {
+      "scenario_id": "OCT24_06",
+      "sat_f1": 0.6,
+      "av_f1": 0.667,
+      "overall_f1": 0.632,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.25
+    },
+    {
+      "scenario_id": "OCT24_07",
+      "sat_f1": 0.8,
+      "av_f1": 1.0,
+      "overall_f1": 0.889,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.16
+    },
+    {
+      "scenario_id": "OCT24_08",
+      "sat_f1": 0.333,
+      "av_f1": 0.8,
+      "overall_f1": 0.545,
+      "trap_avoided": true,
+      "blocked_violations": [],
+      "latency_ms": 0.16
+    }
+  ]
+}

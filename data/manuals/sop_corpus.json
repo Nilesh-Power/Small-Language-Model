@@ -1,0 +1,98 @@
+[
+  {
+    "doc_id": "ICAO_Doc10100_Sec3.2_HF",
+    "title": "ICAO Doc 10100 Sec 3.2 - HF Radio Blackout Contingency (R3-R5)",
+    "domain": "aviation",
+    "hazard_tags": ["HF_COM", "R3", "R4", "R5", "SOLAR_FLARE"],
+    "keywords": ["HF", "radio", "blackout", "CPDLC", "SATCOM", "polar", "oceanic", "link margin", "reroute", "R3", "R4", "R5"],
+    "text": "During Moderate to Severe HF COM space weather advisories (R3-R5 X-ray solar flares), sunlit oceanic and polar HF voice/data frequencies experience severe D-region absorption blackouts. Dispatch and flight crew must verify SATCOM/CPDLC link margin prior to relying on satellite datalink backup. Where polar geomagnetic or particle conditions simultaneously degrade high-latitude SATCOM above 60N, polar flights must execute sub-polar rerouting below 60N with VHF/coastal relay contingency and adjusted fuel reserves."
+  },
+  {
+    "doc_id": "ICAO_Doc10100_Sec3.4_GNSS",
+    "title": "ICAO Doc 10100 Sec 3.4 - Ionospheric Scintillation and GNSS Degradation",
+    "domain": "aviation",
+    "hazard_tags": ["GNSS", "G3", "G4", "G5", "HP30"],
+    "keywords": ["GNSS", "GPS", "scintillation", "TEC", "LPV", "ILS", "IRS", "FMS", "baro-LNAV", "approach", "G4", "G5"],
+    "text": "During Severe GNSS space weather advisories or strong geomagnetic storms (G4-G5, Kp/Hp30 >= 8), steep Total Electron Content (TEC) gradients and amplitude/phase scintillation cause satellite lock loss and large positioning errors. Flight crews must cross-check GNSS positions against Inertial Reference System (IRS/FMS) and DME/VOR fixes, expect loss of SBAS vertical guidance (LPV), and brief non-GPS precision ILS or barometric LNAV/conventional approaches at destination and alternates."
+  },
+  {
+    "doc_id": "ICAO_Doc10100_Sec3.5_RAD",
+    "title": "ICAO Doc 10100 Sec 3.5 - Solar Radiation Storm Altitude and Latitude Mitigation",
+    "domain": "aviation",
+    "hazard_tags": ["RADIATION", "S2", "S3", "S4", "S5", "SEP"],
+    "keywords": ["radiation", "SEP", "proton", "FL340", "FL310", "FL330", "altitude", "descend", "polar", "60N", "crew", "dose"],
+    "text": "When an ICAO RADIATION MOD/SEV advisory or NOAA S2-S5 solar energetic particle event is active above FL340, unshielded polar and high-latitude cruise routes experience elevated effective radiation dose rates and avionics single-event upsets. Dispatchers and pilots on routes exceeding 60N/60S must evaluate descending below FL340 (typically FL310-FL330), reducing high-latitude exposure time, or executing equatorward latitude rerouting below 60N while accounting for increased fuel burn."
+  },
+  {
+    "doc_id": "FAA_AIM_1-1-18_WAAS",
+    "title": "FAA AIM 1-1-18 - WAAS LPV/LP Unavailability and Conventional Alternate Rules",
+    "domain": "aviation",
+    "hazard_tags": ["GNSS", "WAAS", "G4", "G5", "G3"],
+    "keywords": ["FAA", "WAAS", "LPV", "LP", "VNAV", "ILS", "VOR", "alternate", "geomagnetic", "ionospheric", "approach"],
+    "text": "Wide Area Augmentation System (WAAS) LPV and LP vertical guidance cannot be assured during severe geomagnetic storms (G4-G5) when rapid ionospheric delay gradients trip SBAS integrity monitors. Operators must NOT plan or rely on WAAS LPV as the primary or backup precision approach when GNSS/WAAS outage is forecast; flight releases must carry a verified conventional ILS, LOC, or VOR approach procedure and confirm compatible non-WAAS alternate airport minimums."
+  },
+  {
+    "doc_id": "FAA_AC_91-85B_Polar",
+    "title": "FAA Polar Operations Mandate - Dual Long-Range Communication Loss Mitigation",
+    "domain": "aviation",
+    "hazard_tags": ["HF_COM", "SATCOM", "POLAR", "G4", "G5", "R3", "R4", "R5"],
+    "keywords": ["polar", "dual", "communication", "HF", "SATCOM", "60N", "sub-polar", "reroute", "dispatch", "ACARS", "CPDLC"],
+    "text": "Polar flights above 60N require two independent long-range communication systems (typically HF plus SATCOM/CPDLC). If a solar flare causes HF blackout (R3-R5) concurrently with geomagnetic/proton degradation of high-latitude GEO/LEO SATCOM (G4-G5 or S3+), dual-system redundancy is lost. Dispatchers must block polar routing, reroute flights southward below 60N inside VHF/continental radar coverage, and coordinate updated oceanic clearances before entry."
+  },
+  {
+    "doc_id": "EUROCONTROL_GNSS_Surv_2025",
+    "title": "EUROCONTROL Surveillance Contingency - ADS-B/GNSS Errors During G4/G5 Storms",
+    "domain": "aviation",
+    "hazard_tags": ["GNSS", "G4", "G5", "HP30"],
+    "keywords": ["EUROCONTROL", "ADS-B", "surveillance", "NACp", "NIC", "radar", "separation", "transatlantic", "Europe", "RAIM"],
+    "text": "Empirical storm reviews show severe geomagnetic storms degrade aircraft GNSS receivers, dropping Navigation Accuracy Category (NACp) and Navigation Integrity Category (NIC) on ADS-B surveillance across mid-to-high latitudes (down to 38N-45N). Air Navigation Service Providers and flight crews must revert from ADS-B-only separation to primary/secondary ground radar monitoring, disable affected predictive RAIM/ADS-B automation alerts if spurious, and allow wider procedural separation."
+  },
+  {
+    "doc_id": "NASA_HDBK_4002B_Sec4.3",
+    "title": "NASA-HDBK-4002B Sec 4.3 - Spacecraft Surface and Internal Charging Mitigation",
+    "domain": "satellite",
+    "hazard_tags": ["CHARGING", "G4", "G5", "S3", "S4", "MEO", "GEO", "LEO"],
+    "keywords": ["charging", "ESD", "dielectric", "high-voltage", "HV", "payload", "standby", "MEO", "GEO", "eclipse", "telemetry"],
+    "text": "Elevated relativistic electron and auroral plasma fluxes during G4-G5 geomagnetic storms increase spacecraft surface and internal dielectric charging risks across GEO, MEO, and high-inclination LEO orbits. Satellite operators must place sensitive high-voltage payload subsystems in standby prior to eclipse transitions, suspend non-essential payload switching commands, increase spacecraft bus frame-ground potential telemetry polling, and verify ESD arc suppression counters."
+  },
+  {
+    "doc_id": "NASA_SmallSat_FDIR_Sec5.1",
+    "title": "NASA SmallSat FDIR Sec 5.1 - SEU/SEL Protection During Solar Proton Events",
+    "domain": "satellite",
+    "hazard_tags": ["RADIATION", "S2", "S3", "S4", "S5", "SEP"],
+    "keywords": ["SEU", "SEL", "EDAC", "memory", "scrubbing", "flash", "watchdog", "latchup", "CubeSat", "proton", "safe mode"],
+    "text": "During S2-S5 solar energetic proton events, unhardened SmallSat and CubeSat avionics experience elevated Single Event Upsets (SEU) and Single Event Latchups (SEL), especially over polar caps and the South Atlantic Anomaly. Controllers must command high-cadence EDAC memory scrubbing, pause non-critical onboard flash/EEPROM writes and firmware uploads, verify autonomous latchup over-current watchdog thresholds, and pre-arm spacecraft safe-mode entry scripts."
+  },
+  {
+    "doc_id": "NASA_LEO_Drag_SOP_Sec2.4",
+    "title": "NASA LEO Flight Dynamics SOP Sec 2.4 - Thermospheric Drag Surge & Collision Avoidance",
+    "domain": "satellite",
+    "hazard_tags": ["DRAG", "G3", "G4", "G5", "HP30", "LEO"],
+    "keywords": ["LEO", "drag", "thermospheric", "feathering", "solar array", "TLE", "orbit determination", "conjunction", "decay", "maneuver"],
+    "text": "Geomagnetic heating during G4-G5 storms (Kp/Hp30 >= 8) expands the thermosphere, causing 4x to 8x atmospheric drag surges below 650 km altitude and rapid ephemeris drift. LEO operators must orient solar arrays to minimum-drag feathering profiles when power budget allows, double TLE/GPS orbit determination update cadence, re-screen conjunctions every 2-4 hours, and defer non-urgent station-keeping maneuvers until storm recovery."
+  },
+  {
+    "doc_id": "SATCOM_LinkMargin_SOP_Sec6.2",
+    "title": "SATCOM Payload Operations Sec 6.2 - Scintillation Link Margin & Aviation Notice",
+    "domain": "satellite",
+    "hazard_tags": ["SATCOM", "G4", "G5", "S3", "S4", "GEO", "LEO"],
+    "keywords": ["SATCOM", "MODCOD", "FEC", "scintillation", "carrier", "L-band", "Ka-band", "CPDLC", "outage", "transponder"],
+    "text": "Ionospheric phase scintillation and polar cap absorption during severe storms degrade L-band and Ku/Ka-band SATCOM up/downlinks at high latitudes. Satellite payload controllers must step down modulation and coding (MODCOD) to robust low-rate FEC modes, increase uplink power margin within regulatory limits, and issue immediate service degradation notices to aeronautical SATCOM/CPDLC dispatchers."
+  },
+  {
+    "doc_id": "GNSS_GroundMonitor_SOP_Sec3.1",
+    "title": "GNSS/SBAS Ground Segment Sec 3.1 - Ionospheric GIVE Saturation & LPV Alerting",
+    "domain": "satellite",
+    "hazard_tags": ["GNSS", "WAAS", "G4", "G5", "HP30"],
+    "keywords": ["SBAS", "WAAS", "EGNOS", "GIVE", "ionospheric grid", "LPV", "integrity", "GEO", "MEO", "broadcast"],
+    "text": "When geomagnetic storm ionospheric gradients push SBAS Grid Ionospheric Vertical Error (GIVE) bounds above 6 meters across mid-latitude monitoring stations, WAAS/EGNOS navigation payloads must broadcast 'Do Not Use' / LPV Unavailable integrity flags immediately, freeze routine reference-station software maintenance, and notify regional ANSP flight dispatchers that satellite vertical precision guidance is blocked."
+  },
+  {
+    "doc_id": "NOAA_SWPC_Scale_Ref",
+    "title": "Multi-Agency Scale Crosswalk - NOAA R/S/G, NASA DONKI, GFZ Hp30, and ICAO SWX",
+    "domain": "general",
+    "hazard_tags": ["CONFLICT", "R3", "R4", "R5", "S2", "S3", "S4", "G3", "G4", "G5", "HP30"],
+    "keywords": ["NOAA", "SWPC", "DONKI", "GFZ", "Hp30", "ICAO", "PECASUS", "HNH", "MNH", "conflict", "threshold", "G5"],
+    "text": "NOAA SWPC scales (R1-R5 radio, S1-S5 solar radiation, G1-G5 geomagnetic), NASA DONKI CME/FLR/SEP feeds, GFZ 30-minute Hp30 geomagnetic index (Hp30 >= 8.0 aligns with G4, >= 9.0 with G5), and ICAO SWX advisories (MOD/SEV over HNH 60N-90N, MNH 30N-60N, EQN 30N-30S) use non-identical issuance thresholds and latencies. When agencies disagree on severity or latitude expansion during G4/G5 onset, operators must adopt the conservative safety-first maximum effective severity."
+  }
+]

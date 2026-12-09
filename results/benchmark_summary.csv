@@ -1,0 +1,5 @@
+configuration,mode_key,scenarios,satellite_f1,aviation_f1,overall_f1,conflict_acc_pct,trap_avoidance_pct,unsupported_rate_pct,avg_latency_ms,avg_ram_mb
+Baseline 1: Single-Domain Aviation RAG,aviation_only_rag,20,0.0,0.542,0.375,45.0,20.0,6.15,0.17,27.81
+Baseline 2: Single-Domain Satellite RAG,satellite_only_rag,20,0.753,0.0,0.53,45.0,10.0,2.38,0.19,27.85
+Baseline 3: Combined RAG (No Dependency Check),no_dependency_rag,20,0.242,0.542,0.465,100.0,20.0,5.41,0.15,27.88
+Proposed: AeroSpaceGuard-SLM (Full System),full,20,0.574,0.731,0.652,100.0,100.0,0.0,0.24,27.92

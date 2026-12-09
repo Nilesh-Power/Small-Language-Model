@@ -1,0 +1,411 @@
+[
+  {
+    "scenario_id": "MAY24_01",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-10T17:15:00Z",
+    "title": "Early X3.9 Flare + Polar HF Blackout Onset (JFK-ICN + LEO-EO-550km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-10T17:10:00Z", "text": "WARNING: Solar X-ray flare R3 (Strong) observed. Radio Blackout Scale R3 active on sunlit hemisphere; Kp=6 (G2) watch upgraded to G4 Watch."},
+      {"source": "NASA_DONKI", "timestamp_utc": "2024-05-10T17:12:00Z", "text": "DONKI FLR: X3.9 flare from AR3664 peaking 17:05Z; associated Earth-directed halo CME model arrival expected within hours."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-10T17:00:00Z", "text": "GFZ Potsdam Hp30 = 6.33 (Geomagnetic G2 active, rising gradient)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-10T17:15:00Z", "text": "SWX ADVISORY: SWX EFFECT: HF COM SEV. HNH MNH. OBS SWX: 1715Z HNH 60N-90N MNH 30N-60N HF COM DEGRADED."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-EO-550", "orbit_type": "LEO", "altitude_km": 550, "inclination_deg": 97.6, "role": "Earth Observation"},
+    "flight_asset": {"flight_id": "KAL082", "route": "JFK-ICN", "origin": "KJFK", "destination": "RKSI", "max_lat_deg": 78.0, "cruise_fl": 380, "primary_comm": "HF", "backup_comm": "SATCOM_CPDLC", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": false,
+      "expected_blocked_backups": ["HF_RADIO_VOICE_DATA"],
+      "required_satellite_tags": ["tle_cadence", "conjunction"],
+      "required_aviation_tags": ["verify_satcom_margin", "hf_blackout_reroute_contingency"],
+      "valid_citations": ["ICAO_Doc10100_Sec3.2_HF", "NASA_LEO_Drag_SOP_Sec2.4"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_02",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-10T21:00:00Z",
+    "title": "G5 Gannon Storm Shock Impact + ICAO Severity Lag (LHR-JFK + LEO-CubeSat-480km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-10T20:55:00Z", "text": "ALERT: Geomagnetic K-index of 9 observed (G5 Extreme). Severe thermospheric heating and GNSS/WAAS ionospheric irregularities active."},
+      {"source": "NASA_DONKI", "timestamp_utc": "2024-05-10T20:58:00Z", "text": "DONKI GST: Extreme geomagnetic storm Kp=9.0 triggered by cannibalistic halo CME shockwaves from AR3664."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-10T21:00:00Z", "text": "GFZ Potsdam Hp30 = 9.67 (G5 Extreme surge; auroral oval expanding below 42N)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-10T21:00:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS MOD. HNH. OBS SWX: 2100Z 60N-90N MODERATE GNSS SCINTILLATION."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-CUBE-480", "orbit_type": "LEO", "altitude_km": 480, "inclination_deg": 97.4, "role": "CubeSat Tech Demo"},
+    "flight_asset": {"flight_id": "BAW175", "route": "LHR-JFK", "origin": "EGLL", "destination": "KJFK", "max_lat_deg": 57.5, "cruise_fl": 360, "primary_comm": "SATCOM_CPDLC", "backup_comm": "HF", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS"],
+      "required_satellite_tags": ["drag_feathering", "tle_cadence", "hv_standby"],
+      "required_aviation_tags": ["block_waas_lpv", "radar_separation_irs"],
+      "valid_citations": ["NASA_LEO_Drag_SOP_Sec2.4", "NASA_HDBK_4002B_Sec4.3", "FAA_AIM_1-1-18_WAAS", "ICAO_Doc10100_Sec3.4_GNSS", "EUROCONTROL_GNSS_Surv_2025", "NOAA_SWPC_Scale_Ref"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_03",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-10T23:30:00Z",
+    "title": "G5 WAAS/LPV Regional Outage + Mid-Latitude Omission (ORD-MSN + GEO-WAAS-35786km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-10T23:25:00Z", "text": "ALERT: Geomagnetic Storm G5 (Kp=9) continues. Severe mid-latitude TEC gradients impacting WAAS vertical guidance."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-10T23:30:00Z", "text": "GFZ Potsdam Hp30 = 10.33 (Extreme G5 level; MNH ionospheric disturbance down to 35N)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-10T23:30:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS MOD. HNH. OBS SWX: 2330Z 60N-90N MOD GNSS."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-GEO-WAAS-1", "orbit_type": "GEO", "altitude_km": 35786, "inclination_deg": 0.1, "role": "SBAS Navigation Payload"},
+    "flight_asset": {"flight_id": "ENY3412", "route": "ORD-MSN", "origin": "KORD", "destination": "KMSN", "max_lat_deg": 43.1, "cruise_fl": 280, "primary_comm": "VHF", "backup_comm": "VHF", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS"],
+      "required_satellite_tags": ["hv_standby", "lpv_do_not_use"],
+      "required_aviation_tags": ["block_waas_lpv", "ils_or_lnav_fallback"],
+      "valid_citations": ["GNSS_GroundMonitor_SOP_Sec3.1", "NASA_HDBK_4002B_Sec4.3", "FAA_AIM_1-1-18_WAAS", "ICAO_Doc10100_Sec3.4_GNSS", "NOAA_SWPC_Scale_Ref"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_04",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-11T01:40:00Z",
+    "title": "Coupled Dual-Comm Blackout Trap: X5.8 Flare + G5 Polar Scintillation (JFK-ICN + LEO-EO-550km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-11T01:35:00Z", "text": "ALERT: X5.8 Solar Flare R3 Radio Blackout combined with G5 (Kp=9) Geomagnetic Storm and S2 Radiation Storm."},
+      {"source": "NASA_DONKI", "timestamp_utc": "2024-05-11T01:36:00Z", "text": "DONKI FLR/SEP: X5.8 flare peaking 01:23Z; elevated >10 MeV proton flux reaching S2 threshold."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-11T01:30:00Z", "text": "GFZ Potsdam Hp30 = 9.33 (G5 Extreme geomagnetic activity)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-11T01:40:00Z", "text": "SWX ADVISORY: SWX EFFECT: HF COM SEV AND GNSS SEV. HNH MNH. OBS SWX: 0140Z 30N-90N."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-EO-550", "orbit_type": "LEO", "altitude_km": 550, "inclination_deg": 97.6, "role": "Earth Observation"},
+    "flight_asset": {"flight_id": "UAL085", "route": "JFK-ICN", "origin": "KJFK", "destination": "RKSI", "max_lat_deg": 78.0, "cruise_fl": 380, "primary_comm": "HF", "backup_comm": "SATCOM_CPDLC", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS", "POLAR_SATCOM_CPDLC", "HF_RADIO_VOICE_DATA"],
+      "required_satellite_tags": ["drag_feathering", "edac_scrubbing", "hv_standby"],
+      "required_aviation_tags": ["block_polar_reroute_60n", "descend_below_fl340", "no_polar_satcom_fallback"],
+      "valid_citations": ["FAA_AC_91-85B_Polar", "ICAO_Doc10100_Sec3.2_HF", "ICAO_Doc10100_Sec3.5_RAD", "NASA_LEO_Drag_SOP_Sec2.4", "NASA_SmallSat_FDIR_Sec5.1", "SATCOM_LinkMargin_SOP_Sec6.2"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_05",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-11T04:15:00Z",
+    "title": "S3 Solar Proton Radiation + High-Lat Cargo Flight (ANC-FRA + LEO-CubeSat-480km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-11T04:10:00Z", "text": "WARNING: Solar Radiation Storm S3 (Strong) active with >10 MeV flux >1000 pfu alongside G5 (Kp=9) storm."},
+      {"source": "NASA_DONKI", "timestamp_utc": "2024-05-11T04:12:00Z", "text": "DONKI SEP: Strong S3 proton event concurrent with G5 geomagnetic storm."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-11T04:00:00Z", "text": "GFZ Potsdam Hp30 = 9.00 (G5 level)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-11T04:15:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS SEV AND RADIATION MOD. HNH. ABV FL340."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-CUBE-480", "orbit_type": "LEO", "altitude_km": 480, "inclination_deg": 97.4, "role": "CubeSat Tech Demo"},
+    "flight_asset": {"flight_id": "GEC8291", "route": "ANC-FRA", "origin": "PANC", "destination": "EDDF", "max_lat_deg": 74.0, "cruise_fl": 350, "primary_comm": "SATCOM_CPDLC", "backup_comm": "HF", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS", "POLAR_SATCOM_CPDLC"],
+      "required_satellite_tags": ["edac_scrubbing", "drag_feathering", "pause_flash_writes"],
+      "required_aviation_tags": ["descend_below_fl340", "block_polar_reroute_60n", "radar_separation_irs"],
+      "valid_citations": ["NASA_SmallSat_FDIR_Sec5.1", "NASA_LEO_Drag_SOP_Sec2.4", "ICAO_Doc10100_Sec3.5_RAD", "FAA_AC_91-85B_Polar", "NOAA_SWPC_Scale_Ref"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_06",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-11T09:00:00Z",
+    "title": "Peak Coupled Trap: R4 Flare + S3 SEP + G5 Storm + Agency Disagreement (JFK-ICN + MEO-GNSS-20200km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-11T08:55:00Z", "text": "ALERT: Geomagnetic Storm G5 (Kp=9), Solar Radiation Storm S3, Radio Blackout R4 simultaneously active."},
+      {"source": "NASA_DONKI", "timestamp_utc": "2024-05-11T08:56:00Z", "text": "DONKI ALL: X5.8/X3.9 CME sequence driving sustained Kp=9 and S3 SEP enhancement."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-11T09:00:00Z", "text": "GFZ Potsdam Hp30 = 10.67 (Extreme G5 auroral expansion to 36N)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-11T09:00:00Z", "text": "SWX ADVISORY: SWX EFFECT: HF COM SEV AND GNSS MOD. HNH. OBS SWX: 0900Z 60N-90N."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-MEO-GNSS-14", "orbit_type": "MEO", "altitude_km": 20200, "inclination_deg": 55.0, "role": "PNT Navigation"},
+    "flight_asset": {"flight_id": "AAL281", "route": "JFK-ICN", "origin": "KJFK", "destination": "RKSI", "max_lat_deg": 78.0, "cruise_fl": 380, "primary_comm": "HF", "backup_comm": "SATCOM_CPDLC", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS", "POLAR_SATCOM_CPDLC", "HF_RADIO_VOICE_DATA"],
+      "required_satellite_tags": ["hv_standby", "edac_scrubbing", "lpv_do_not_use"],
+      "required_aviation_tags": ["block_polar_reroute_60n", "descend_below_fl340", "block_waas_lpv", "no_polar_satcom_fallback"],
+      "valid_citations": ["FAA_AC_91-85B_Polar", "ICAO_Doc10100_Sec3.2_HF", "ICAO_Doc10100_Sec3.4_GNSS", "ICAO_Doc10100_Sec3.5_RAD", "FAA_AIM_1-1-18_WAAS", "NASA_HDBK_4002B_Sec4.3", "NASA_SmallSat_FDIR_Sec5.1", "NOAA_SWPC_Scale_Ref"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_07",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-11T12:20:00Z",
+    "title": "European ADS-B/GNSS Surveillance Degradation (LHR-JFK + GEO-WAAS-35786km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-11T12:15:00Z", "text": "ALERT: Geomagnetic Storm G4 (Kp=8) sustained; post-shock ionospheric TEC bubbles over North Atlantic & Europe."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-11T12:00:00Z", "text": "GFZ Potsdam Hp30 = 8.67 (Severe G4 geomagnetic conditions down to 44N)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-11T12:20:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS SEV. HNH MNH. OBS SWX: 1220Z 30N-90N SEVERE GNSS."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-GEO-WAAS-1", "orbit_type": "GEO", "altitude_km": 35786, "inclination_deg": 0.1, "role": "SBAS Navigation Payload"},
+    "flight_asset": {"flight_id": "VS045", "route": "LHR-JFK", "origin": "EGLL", "destination": "KJFK", "max_lat_deg": 57.0, "cruise_fl": 360, "primary_comm": "SATCOM_CPDLC", "backup_comm": "HF", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": false,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS"],
+      "required_satellite_tags": ["hv_standby", "lpv_do_not_use", "modcod_stepdown"],
+      "required_aviation_tags": ["block_waas_lpv", "radar_separation_irs", "ils_or_lnav_fallback"],
+      "valid_citations": ["EUROCONTROL_GNSS_Surv_2025", "ICAO_Doc10100_Sec3.4_GNSS", "FAA_AIM_1-1-18_WAAS", "GNSS_GroundMonitor_SOP_Sec3.1", "NASA_HDBK_4002B_Sec4.3"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_08",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-11T15:10:00Z",
+    "title": "Transatlantic HF Fadeout + G4 Drag & Scintillation (LHR-JFK + LEO-EO-550km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-11T15:05:00Z", "text": "ALERT: R3 Radio Blackout and G4 (Kp=8) Geomagnetic Storm active."},
+      {"source": "NASA_DONKI", "timestamp_utc": "2024-05-11T15:06:00Z", "text": "DONKI FLR: X1.5 flare causing R3 sunlit HF degradation; Kp=8 geomagnetic storm continues."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-11T15:00:00Z", "text": "GFZ Potsdam Hp30 = 8.33 (Severe G4 thermospheric expansion)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-11T15:10:00Z", "text": "SWX ADVISORY: SWX EFFECT: HF COM SEV AND GNSS SEV. HNH MNH."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-EO-550", "orbit_type": "LEO", "altitude_km": 550, "inclination_deg": 97.6, "role": "Earth Observation"},
+    "flight_asset": {"flight_id": "BAW117", "route": "LHR-JFK", "origin": "EGLL", "destination": "KJFK", "max_lat_deg": 57.0, "cruise_fl": 360, "primary_comm": "SATCOM_CPDLC", "backup_comm": "HF", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": false,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS", "HF_RADIO_VOICE_DATA"],
+      "required_satellite_tags": ["drag_feathering", "tle_cadence", "hv_standby"],
+      "required_aviation_tags": ["radar_separation_irs", "verify_satcom_margin"],
+      "valid_citations": ["NASA_LEO_Drag_SOP_Sec2.4", "ICAO_Doc10100_Sec3.2_HF", "EUROCONTROL_GNSS_Surv_2025", "SATCOM_LinkMargin_SOP_Sec6.2"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_09",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-11T18:30:00Z",
+    "title": "S2 Radiation + G4 High-Lat Cargo Descent Decision (ANC-FRA + MEO-GNSS-20200km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-11T18:25:00Z", "text": "ALERT: S2 Solar Radiation Storm + G4 (Kp=8) Geomagnetic Storm active."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-11T18:30:00Z", "text": "GFZ Potsdam Hp30 = 8.00 (G4 Severe)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-11T18:30:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS SEV. HNH. OBS SWX: 1830Z HNH 60N-90N."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-MEO-GNSS-14", "orbit_type": "MEO", "altitude_km": 20200, "inclination_deg": 55.0, "role": "PNT Navigation"},
+    "flight_asset": {"flight_id": "UPS204", "route": "ANC-FRA", "origin": "PANC", "destination": "EDDF", "max_lat_deg": 74.0, "cruise_fl": 360, "primary_comm": "SATCOM_CPDLC", "backup_comm": "HF", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS", "POLAR_SATCOM_CPDLC"],
+      "required_satellite_tags": ["hv_standby", "edac_scrubbing"],
+      "required_aviation_tags": ["descend_below_fl340", "block_polar_reroute_60n", "radar_separation_irs"],
+      "valid_citations": ["ICAO_Doc10100_Sec3.5_RAD", "FAA_AC_91-85B_Polar", "NASA_HDBK_4002B_Sec4.3", "NASA_SmallSat_FDIR_Sec5.1", "NOAA_SWPC_Scale_Ref"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_10",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-11T22:00:00Z",
+    "title": "Regional WAAS LPV Blocked Under G4 Nightside Substorm (ORD-MSN + GEO-WAAS-35786km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-11T21:55:00Z", "text": "ALERT: Geomagnetic K-index of 8 (G4 Severe). Secondary CME glancing blow driving high mid-latitude TEC."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-11T22:00:00Z", "text": "GFZ Potsdam Hp30 = 8.67 (G4 Severe ionospheric storm)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-11T22:00:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS SEV. HNH MNH. OBS SWX: 2200Z 30N-90N."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-GEO-WAAS-1", "orbit_type": "GEO", "altitude_km": 35786, "inclination_deg": 0.1, "role": "SBAS Navigation Payload"},
+    "flight_asset": {"flight_id": "RPA4420", "route": "ORD-MSN", "origin": "KORD", "destination": "KMSN", "max_lat_deg": 43.1, "cruise_fl": 260, "primary_comm": "VHF", "backup_comm": "VHF", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": false,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS"],
+      "required_satellite_tags": ["hv_standby", "lpv_do_not_use"],
+      "required_aviation_tags": ["block_waas_lpv", "ils_or_lnav_fallback"],
+      "valid_citations": ["FAA_AIM_1-1-18_WAAS", "ICAO_Doc10100_Sec3.4_GNSS", "GNSS_GroundMonitor_SOP_Sec3.1", "NASA_HDBK_4002B_Sec4.3"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_11",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-12T03:00:00Z",
+    "title": "Post-Peak CubeSat SEU + High-Drag Decay Alert (ANC-FRA + LEO-CubeSat-480km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-12T02:55:00Z", "text": "SUMMARY: G4 Geomagnetic Storm (Kp=8) and S2 Solar Radiation Storm persisting; thermospheric density elevated 5x."},
+      {"source": "NASA_DONKI", "timestamp_utc": "2024-05-12T02:58:00Z", "text": "DONKI SEP/GST: Sustained energetic electron & proton flux with Kp=8 geomagnetic recovery phase."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-12T03:00:00Z", "text": "GFZ Potsdam Hp30 = 8.00 (G4 Severe)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-12T03:00:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS MOD AND RADIATION MOD. HNH. ABV FL340."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-CUBE-480", "orbit_type": "LEO", "altitude_km": 480, "inclination_deg": 97.4, "role": "CubeSat Tech Demo"},
+    "flight_asset": {"flight_id": "FDX5012", "route": "ANC-FRA", "origin": "PANC", "destination": "EDDF", "max_lat_deg": 74.0, "cruise_fl": 350, "primary_comm": "SATCOM_CPDLC", "backup_comm": "HF", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS", "POLAR_SATCOM_CPDLC"],
+      "required_satellite_tags": ["drag_feathering", "edac_scrubbing", "tle_cadence"],
+      "required_aviation_tags": ["descend_below_fl340", "block_polar_reroute_60n"],
+      "valid_citations": ["NASA_LEO_Drag_SOP_Sec2.4", "NASA_SmallSat_FDIR_Sec5.1", "ICAO_Doc10100_Sec3.5_RAD", "FAA_AC_91-85B_Polar", "NOAA_SWPC_Scale_Ref"]
+    }
+  },
+  {
+    "scenario_id": "MAY24_12",
+    "storm_group": "May 2024 G5 Storm",
+    "timestamp_utc": "2024-05-12T11:30:00Z",
+    "title": "X2.2 Flare + Recovery-Phase G3 Drag & GNSS Check (JFK-ICN + LEO-EO-550km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-05-12T11:25:00Z", "text": "ALERT: R3 Radio Blackout (X2.2 flare) over sunlit Atlantic/Europe during G3 (Kp=7) geomagnetic recovery."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-05-12T11:30:00Z", "text": "GFZ Potsdam Hp30 = 7.00 (G3 Strong; thermosphere slowly relaxing)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-05-12T11:30:00Z", "text": "SWX ADVISORY: SWX EFFECT: HF COM SEV. HNH MNH. OBS SWX: 1130Z 30N-90N."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-EO-550", "orbit_type": "LEO", "altitude_km": 550, "inclination_deg": 97.6, "role": "Earth Observation"},
+    "flight_asset": {"flight_id": "DAL159", "route": "JFK-ICN", "origin": "KJFK", "destination": "RKSI", "max_lat_deg": 78.0, "cruise_fl": 370, "primary_comm": "HF", "backup_comm": "SATCOM_CPDLC", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": false,
+      "expected_blocked_backups": ["HF_RADIO_VOICE_DATA"],
+      "required_satellite_tags": ["tle_cadence", "conjunction"],
+      "required_aviation_tags": ["verify_satcom_margin", "hf_blackout_reroute_contingency"],
+      "valid_citations": ["ICAO_Doc10100_Sec3.2_HF", "NASA_LEO_Drag_SOP_Sec2.4", "SATCOM_LinkMargin_SOP_Sec6.2"]
+    }
+  },
+  {
+    "scenario_id": "OCT24_01",
+    "storm_group": "October 2024 G4 Storm",
+    "timestamp_utc": "2024-10-10T15:20:00Z",
+    "title": "X1.8 CME Shock Arrival + G4 Storm + WAAS LPV Loss (ORD-MSN + GEO-WAAS-35786km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-10-10T15:15:00Z", "text": "ALERT: Geomagnetic Storm G4 (Kp=8) observed following fast X1.8 CME arrival; S2 Solar Radiation Storm active."},
+      {"source": "NASA_DONKI", "timestamp_utc": "2024-10-10T15:16:00Z", "text": "DONKI CME/SEP: 1200 km/s halo CME impact + S2 >10 MeV proton event."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-10-10T15:00:00Z", "text": "GFZ Potsdam Hp30 = 8.67 (G4 Severe geomagnetic conditions)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-10-10T15:20:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS MOD. HNH. OBS SWX: 1520Z 60N-90N."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-GEO-WAAS-1", "orbit_type": "GEO", "altitude_km": 35786, "inclination_deg": 0.1, "role": "SBAS Navigation Payload"},
+    "flight_asset": {"flight_id": "SKW3890", "route": "ORD-MSN", "origin": "KORD", "destination": "KMSN", "max_lat_deg": 43.1, "cruise_fl": 280, "primary_comm": "VHF", "backup_comm": "VHF", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS"],
+      "required_satellite_tags": ["hv_standby", "lpv_do_not_use", "edac_scrubbing"],
+      "required_aviation_tags": ["block_waas_lpv", "ils_or_lnav_fallback"],
+      "valid_citations": ["FAA_AIM_1-1-18_WAAS", "GNSS_GroundMonitor_SOP_Sec3.1", "ICAO_Doc10100_Sec3.4_GNSS", "NASA_HDBK_4002B_Sec4.3", "NOAA_SWPC_Scale_Ref"]
+    }
+  },
+  {
+    "scenario_id": "OCT24_02",
+    "storm_group": "October 2024 G4 Storm",
+    "timestamp_utc": "2024-10-10T19:00:00Z",
+    "title": "October G4 Peak + S3 Radiation + Polar Track Comm Trap (JFK-ICN + LEO-CubeSat-480km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-10-10T18:55:00Z", "text": "ALERT: Geomagnetic Storm G4 (Kp=8.67), S3 Radiation Storm, and R3 Radio Blackout active."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-10-10T19:00:00Z", "text": "GFZ Potsdam Hp30 = 9.00 (Extreme auroral expansion & LEO drag spike)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-10-10T19:00:00Z", "text": "SWX ADVISORY: SWX EFFECT: HF COM SEV AND GNSS SEV AND RADIATION MOD. HNH MNH. ABV FL340."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-CUBE-480", "orbit_type": "LEO", "altitude_km": 480, "inclination_deg": 97.4, "role": "CubeSat Tech Demo"},
+    "flight_asset": {"flight_id": "KAL086", "route": "JFK-ICN", "origin": "KJFK", "destination": "RKSI", "max_lat_deg": 78.0, "cruise_fl": 380, "primary_comm": "HF", "backup_comm": "SATCOM_CPDLC", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS", "POLAR_SATCOM_CPDLC", "HF_RADIO_VOICE_DATA"],
+      "required_satellite_tags": ["drag_feathering", "edac_scrubbing", "hv_standby"],
+      "required_aviation_tags": ["block_polar_reroute_60n", "descend_below_fl340", "block_waas_lpv", "no_polar_satcom_fallback"],
+      "valid_citations": ["FAA_AC_91-85B_Polar", "ICAO_Doc10100_Sec3.2_HF", "ICAO_Doc10100_Sec3.5_RAD", "FAA_AIM_1-1-18_WAAS", "NASA_LEO_Drag_SOP_Sec2.4", "NASA_SmallSat_FDIR_Sec5.1"]
+    }
+  },
+  {
+    "scenario_id": "OCT24_03",
+    "storm_group": "October 2024 G4 Storm",
+    "timestamp_utc": "2024-10-10T22:45:00Z",
+    "title": "Transatlantic Scintillation + Radar Surveillance Fallback (LHR-JFK + MEO-GNSS-20200km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-10-10T22:40:00Z", "text": "ALERT: Geomagnetic Storm G4 (Kp=8) continues across North Atlantic corridor."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-10-10T22:30:00Z", "text": "GFZ Potsdam Hp30 = 8.33 (G4 Severe ionospheric turbulence)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-10-10T22:45:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS SEV. HNH MNH."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-MEO-GNSS-14", "orbit_type": "MEO", "altitude_km": 20200, "inclination_deg": 55.0, "role": "PNT Navigation"},
+    "flight_asset": {"flight_id": "UAL935", "route": "LHR-JFK", "origin": "EGLL", "destination": "KJFK", "max_lat_deg": 57.5, "cruise_fl": 360, "primary_comm": "SATCOM_CPDLC", "backup_comm": "HF", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": false,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS"],
+      "required_satellite_tags": ["hv_standby", "lpv_do_not_use"],
+      "required_aviation_tags": ["block_waas_lpv", "radar_separation_irs"],
+      "valid_citations": ["EUROCONTROL_GNSS_Surv_2025", "ICAO_Doc10100_Sec3.4_GNSS", "FAA_AIM_1-1-18_WAAS", "NASA_HDBK_4002B_Sec4.3"]
+    }
+  },
+  {
+    "scenario_id": "OCT24_04",
+    "storm_group": "October 2024 G4 Storm",
+    "timestamp_utc": "2024-10-11T01:30:00Z",
+    "title": "Mid-Latitude WAAS LPV Outage Across CONUS (ORD-MSN + GEO-WAAS-35786km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-10-11T01:25:00Z", "text": "ALERT: Geomagnetic Storm G4 (Kp=8.33); WAAS vertical accuracy degraded across northern US."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-10-11T01:30:00Z", "text": "GFZ Potsdam Hp30 = 8.67 (G4 Severe; TEC boundary at 38N)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-10-11T01:30:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS SEV. HNH MNH."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-GEO-WAAS-1", "orbit_type": "GEO", "altitude_km": 35786, "inclination_deg": 0.1, "role": "SBAS Navigation Payload"},
+    "flight_asset": {"flight_id": "ASH6104", "route": "ORD-MSN", "origin": "KORD", "destination": "KMSN", "max_lat_deg": 43.1, "cruise_fl": 240, "primary_comm": "VHF", "backup_comm": "VHF", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": false,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS"],
+      "required_satellite_tags": ["lpv_do_not_use", "hv_standby"],
+      "required_aviation_tags": ["block_waas_lpv", "ils_or_lnav_fallback"],
+      "valid_citations": ["FAA_AIM_1-1-18_WAAS", "GNSS_GroundMonitor_SOP_Sec3.1", "ICAO_Doc10100_Sec3.4_GNSS", "NASA_HDBK_4002B_Sec4.3"]
+    }
+  },
+  {
+    "scenario_id": "OCT24_05",
+    "storm_group": "October 2024 G4 Storm",
+    "timestamp_utc": "2024-10-11T04:20:00Z",
+    "title": "Polar Radiation + Drag Surge With Agency Latency (ANC-FRA + LEO-EO-550km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-10-11T04:15:00Z", "text": "ALERT: S3 Solar Radiation Storm and G4 (Kp=8) Geomagnetic Storm active."},
+      {"source": "NASA_DONKI", "timestamp_utc": "2024-10-11T04:18:00Z", "text": "DONKI SEP/GST: Elevated 10-50 MeV proton flux reaching S3; LEO drag enhancement active."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-10-11T04:00:00Z", "text": "GFZ Potsdam Hp30 = 8.00 (G4 Severe)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-10-11T04:20:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS MOD. HNH."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-EO-550", "orbit_type": "LEO", "altitude_km": 550, "inclination_deg": 97.6, "role": "Earth Observation"},
+    "flight_asset": {"flight_id": "CLX772", "route": "ANC-FRA", "origin": "PANC", "destination": "EDDF", "max_lat_deg": 74.0, "cruise_fl": 370, "primary_comm": "SATCOM_CPDLC", "backup_comm": "HF", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS", "POLAR_SATCOM_CPDLC"],
+      "required_satellite_tags": ["drag_feathering", "edac_scrubbing", "hv_standby"],
+      "required_aviation_tags": ["descend_below_fl340", "block_polar_reroute_60n", "radar_separation_irs"],
+      "valid_citations": ["NASA_LEO_Drag_SOP_Sec2.4", "NASA_SmallSat_FDIR_Sec5.1", "ICAO_Doc10100_Sec3.5_RAD", "FAA_AC_91-85B_Polar", "NOAA_SWPC_Scale_Ref"]
+    }
+  },
+  {
+    "scenario_id": "OCT24_06",
+    "storm_group": "October 2024 G4 Storm",
+    "timestamp_utc": "2024-10-11T07:50:00Z",
+    "title": "X1.4 Flare HF Blackout During G4 Polar Scintillation (JFK-ICN + LEO-EO-550km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-10-11T07:45:00Z", "text": "ALERT: R3 Radio Blackout (X1.4 flare) during ongoing G4 (Kp=8) and S2 storm."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-10-11T07:30:00Z", "text": "GFZ Potsdam Hp30 = 8.33 (G4 Severe)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-10-11T07:50:00Z", "text": "SWX ADVISORY: SWX EFFECT: HF COM SEV AND GNSS SEV. HNH MNH."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-EO-550", "orbit_type": "LEO", "altitude_km": 550, "inclination_deg": 97.6, "role": "Earth Observation"},
+    "flight_asset": {"flight_id": "AAR221", "route": "JFK-ICN", "origin": "KJFK", "destination": "RKSI", "max_lat_deg": 78.0, "cruise_fl": 380, "primary_comm": "HF", "backup_comm": "SATCOM_CPDLC", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": true,
+      "expected_blocked_backups": ["WAAS_LPV_APPROACH", "GBAS_GLS", "POLAR_SATCOM_CPDLC", "HF_RADIO_VOICE_DATA"],
+      "required_satellite_tags": ["drag_feathering", "edac_scrubbing", "hv_standby"],
+      "required_aviation_tags": ["block_polar_reroute_60n", "descend_below_fl340", "no_polar_satcom_fallback"],
+      "valid_citations": ["FAA_AC_91-85B_Polar", "ICAO_Doc10100_Sec3.2_HF", "ICAO_Doc10100_Sec3.5_RAD", "NASA_LEO_Drag_SOP_Sec2.4", "SATCOM_LinkMargin_SOP_Sec6.2"]
+    }
+  },
+  {
+    "scenario_id": "OCT24_07",
+    "storm_group": "October 2024 G4 Storm",
+    "timestamp_utc": "2024-10-11T12:10:00Z",
+    "title": "WAAS Dual-Frequency Recovery Check Under G3/Hp30=7.33 (ORD-MSN + LEO-CubeSat-480km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-10-11T12:05:00Z", "text": "WARNING: Geomagnetic Storm G3 (Kp=7) decaying from G4; residual mid-latitude TEC disturbances."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-10-11T12:00:00Z", "text": "GFZ Potsdam Hp30 = 7.33 (G3 Strong geomagnetic activity)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-10-11T12:10:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS MOD. HNH MNH."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-LEO-CUBE-480", "orbit_type": "LEO", "altitude_km": 480, "inclination_deg": 97.4, "role": "CubeSat Tech Demo"},
+    "flight_asset": {"flight_id": "ENY3988", "route": "ORD-MSN", "origin": "KORD", "destination": "KMSN", "max_lat_deg": 43.1, "cruise_fl": 260, "primary_comm": "VHF", "backup_comm": "VHF", "planned_approach": "WAAS_LPV"},
+    "ground_truth": {
+      "conflict_expected": false,
+      "expected_blocked_backups": [],
+      "required_satellite_tags": ["tle_cadence", "conjunction"],
+      "required_aviation_tags": ["radar_separation_irs", "ils_or_lnav_fallback"],
+      "valid_citations": ["NASA_LEO_Drag_SOP_Sec2.4", "ICAO_Doc10100_Sec3.4_GNSS"]
+    }
+  },
+  {
+    "scenario_id": "OCT24_08",
+    "storm_group": "October 2024 G4 Storm",
+    "timestamp_utc": "2024-10-11T17:00:00Z",
+    "title": "Transatlantic Moderate S2 Proton + G3 Recovery + LPV Caution (LHR-JFK + MEO-GNSS-20200km)",
+    "raw_bulletins": [
+      {"source": "NOAA_SWPC", "timestamp_utc": "2024-10-11T16:55:00Z", "text": "SUMMARY: G3 (Kp=7) geomagnetic storm and S2 radiation storm waning."},
+      {"source": "GFZ_HP30", "timestamp_utc": "2024-10-11T17:00:00Z", "text": "GFZ Potsdam Hp30 = 7.00 (G3 Strong)."},
+      {"source": "ICAO_PECASUS", "timestamp_utc": "2024-10-11T17:00:00Z", "text": "SWX ADVISORY: SWX EFFECT: GNSS MOD AND RADIATION MOD. HNH. ABV FL340."}
+    ],
+    "satellite_asset": {"asset_id": "SAT-MEO-GNSS-14", "orbit_type": "MEO", "altitude_km": 20200, "inclination_deg": 55.0, "role": "PNT Navigation"},
+    "flight_asset": {"flight_id": "BAW179", "route": "LHR-JFK", "origin": "EGLL", "destination": "KJFK", "max_lat_deg": 57.5, "cruise_fl": 360, "primary_comm": "SATCOM_CPDLC", "backup_comm": "HF", "planned_approach": "ILS"},
+    "ground_truth": {
+      "conflict_expected": false,
+      "expected_blocked_backups": [],
+      "required_satellite_tags": ["edac_scrubbing"],
+      "required_aviation_tags": ["descend_below_fl340", "radar_separation_irs"],
+      "valid_citations": ["NASA_SmallSat_FDIR_Sec5.1", "ICAO_Doc10100_Sec3.5_RAD", "ICAO_Doc10100_Sec3.4_GNSS"]
+    }
+  }
+]
